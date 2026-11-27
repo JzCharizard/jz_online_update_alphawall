@@ -12,5 +12,5 @@ curl -fsSL https://raw.githubusercontent.com/JzCharizard/jz_online_update_alphaw
 
 - Product Version: `v1.2.15-alphawall`
 - Package: `jzzn-v1.2.15-alphawall-update-linux-x86_64.7z`
-- Size: `18268481` bytes
-- SHA-256: `8798ff995998ed1e0ca1c8f1a8b69aa86d5c1729793d2bbece8fb645fe5e91f9`
+- Size: `18262785` bytes
+- SHA-256: `6aa08c771486c7f0b2ee461767a1af3abd7cbe8cde6193a69d099779fef368bc`

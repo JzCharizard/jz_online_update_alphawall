@@ -12,7 +12,7 @@ SHA_NAME="$PACKAGE_NAME.sha256"
 SIG_NAME="$PACKAGE_NAME.sig"
 RELEASE_BASE="https://github.com/JzCharizard/jz_online_update_alphawall/releases/download/$RELEASE_TAG"
 DOWNLOAD_HOST="github.com"
-PACKAGE_SHA256="8798ff995998ed1e0ca1c8f1a8b69aa86d5c1729793d2bbece8fb645fe5e91f9"
+PACKAGE_SHA256="6aa08c771486c7f0b2ee461767a1af3abd7cbe8cde6193a69d099779fef368bc"
 SIGNING_KEY_FINGERPRINT="eda973d767d633f54fc31d892bdd7dacc8fdb64de160f0e349e953f93fb7376e"
 REQUIRED_PACKAGES="ca-certificates curl wget bash coreutils tar openssl p7zip-full postgresql-client iproute2 iputils-ping rsyslog logrotate util-linux procps"
 

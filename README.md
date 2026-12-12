@@ -1,4 +1,4 @@
-# JZZN Sniff AlphaWall GitHub Online Updater (v1.2.15-alphawall)
+# JZZN Sniff AlphaWall GitHub Online Updater (v1.2.18-alphawall)
 
 AlphaWall customer release (Alpha Sentinels branding + `asadmin` primary administrator account).
 
@@ -10,7 +10,7 @@ curl -fsSL https://raw.githubusercontent.com/JzCharizard/jz_online_update_alphaw
 
 ## Release Metadata
 
-- Product Version: `v1.2.15-alphawall`
-- Package: `jzzn-v1.2.15-alphawall-update-linux-x86_64.7z`
-- Size: `18263233` bytes
-- SHA-256: `7a6822417a124165a0aad459df80358a8308dfad7e75ca09174e80d7072c7a6f`
+- Product Version: `v1.2.18-alphawall`
+- Package: `jzzn-v1.2.18-alphawall-update-linux-x86_64.7z`
+- Size: `18259953` bytes
+- SHA-256: `54ef5639d551a10731c4e6a6ca8766a4abc7e7a5227b973d83a75a2c003897bc`

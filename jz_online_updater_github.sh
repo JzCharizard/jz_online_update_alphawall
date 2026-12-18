@@ -5,14 +5,14 @@
 
 set -Eeuo pipefail
 
-RELEASE_TAG="v1.2.18-alphawall"
-PRODUCT_VERSION="v1.2.18-alphawall"
-PACKAGE_NAME="jzzn-v1.2.18-alphawall-update-linux-x86_64.7z"
+RELEASE_TAG="v1.2.20-alphawall"
+PRODUCT_VERSION="v1.2.20-alphawall"
+PACKAGE_NAME="jzzn-v1.2.20-alphawall-update-linux-x86_64.7z"
 SHA_NAME="$PACKAGE_NAME.sha256"
 SIG_NAME="$PACKAGE_NAME.sig"
 RELEASE_BASE="https://github.com/JzCharizard/jz_online_update_alphawall/releases/download/$RELEASE_TAG"
 DOWNLOAD_HOST="github.com"
-PACKAGE_SHA256="54ef5639d551a10731c4e6a6ca8766a4abc7e7a5227b973d83a75a2c003897bc"
+PACKAGE_SHA256="2584b885f92b630453cf162a5495cf73c481fd5b8ac583679d68b53ad2ae7521"
 SIGNING_KEY_FINGERPRINT="eda973d767d633f54fc31d892bdd7dacc8fdb64de160f0e349e953f93fb7376e"
 REQUIRED_PACKAGES="ca-certificates curl wget bash coreutils tar openssl p7zip-full postgresql-client iproute2 iputils-ping rsyslog logrotate util-linux procps"
 
